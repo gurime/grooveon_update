@@ -460,19 +460,19 @@ const showEmpty = !loadingTracks && tracks.length === 0;
 return (
 <div className="min-h-screen bg-[#100d16] text-[#f7f3fa]">
 <div className="grid min-h-[calc(100vh-86px)] grid-cols-[228px_minmax(0,1fr)] max-[900px]:grid-cols-[190px_minmax(0,1fr)] max-[650px]:block max-[650px]:min-h-[calc(100vh-132px)]">
-<aside className="flex min-h-full flex-col border-r border-white/10 bg-[#14111b] px-5 py-[31px] pb-6 max-[900px]:px-[14px] max-[650px]:h-[69px] max-[650px]:min-h-0 max-[650px]:flex-row max-[650px]:items-center max-[650px]:justify-between max-[650px]:border-r-0 max-[650px]:border-b max-[650px]:px-[17px] max-[650px]:py-0">
-<Link className="mb-[43px] ml-2 inline-flex items-center max-[650px]:m-0" href="/" aria-label="GrooveOn home">
-<Image className="h-auto w-[140px] max-[650px]:w-[118px]" src="/images/grooveon_logo.png" alt="GrooveOn" width={310} height={80} />
+<aside className="flex min-h-full flex-col border-r border-white/10 bg-[#14111b] px-5 py-7.75 pb-6 max-[900px]:px-3.5 max-[650px]:h-17.25 max-[650px]:min-h-0 max-[650px]:flex-row max-[650px]:items-center max-[650px]:justify-between max-[650px]:border-r-0 max-[650px]:border-b max-[650px]:px-4.25 max-[650px]:py-0">
+<Link className="mb-10.75 ml-2 inline-flex items-center max-[650px]:m-0" href="/" aria-label="GrooveOn home">
+<Image className="h-auto w-35 max-[650px]:w-29.5" src="/images/grooveon_logo.png" alt="GrooveOn" width={310} height={80} />
 </Link>
-<nav className="grid gap-[7px] max-[650px]:flex max-[650px]:gap-[3px]" aria-label="Player navigation">
-<Link className="flex min-h-[42px] w-full items-center gap-3 rounded-md bg-[#24202b] px-3 text-[13px] text-white transition-colors max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-[5px] max-[650px]:px-[9px] max-[650px]:text-[10px]" href="/">
+<nav className="grid gap-1.75 max-[650px]:flex max-[650px]:gap-0.75" aria-label="Player navigation">
+<Link className="flex min-h-10.5 w-full items-center gap-3 rounded-md bg-[#24202b] px-3 text-[13px] text-white transition-colors max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-1.25 max-[650px]:px-2.25 max-[650px]:text-[10px]" href="/">
 <span className="grid w-5 place-items-center text-[#ff91d9] max-[650px]:w-auto"><Home size={17} /></span>Home
 </Link>
-<a className="flex min-h-[42px] w-full items-center gap-3 rounded-md px-3 text-[13px] text-[#a69dad] transition-colors hover:bg-[#24202b] hover:text-white max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-[5px] max-[650px]:px-[9px] max-[650px]:text-[10px]" href="#library">
+<a className="flex min-h-10.5 w-full items-center gap-3 rounded-md px-3 text-[13px] text-[#a69dad] transition-colors hover:bg-[#24202b] hover:text-white max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-1.25 max-[650px]:px-2.25 max-[650px]:text-[10px]" href="#library">
 <span className="grid w-5 place-items-center text-[#c4b8cd] max-[650px]:w-auto"><ListMusic size={17} /></span>Your library
 </a>
 <button
-className="flex min-h-[42px] w-full items-center gap-3 rounded-md border-0 bg-transparent px-3 text-left text-[13px] text-[#a69dad] transition-colors hover:bg-[#24202b] hover:text-white disabled:cursor-not-allowed disabled:opacity-50 max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-[5px] max-[650px]:px-[9px] max-[650px]:text-[10px]"
+className="flex min-h-10.5 w-full items-center gap-3 rounded-md border-0 bg-transparent px-3 text-left text-[13px] text-[#a69dad] transition-colors hover:bg-[#24202b] hover:text-white disabled:cursor-not-allowed disabled:opacity-50 max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-1.25 max-[650px]:px-2.25 max-[650px]:text-[10px]"
 type="button"
 onClick={() => fileInputRef.current?.click()}
 disabled={!user || uploading}
@@ -480,12 +480,12 @@ disabled={!user || uploading}
 <span className="grid w-5 place-items-center text-[#c4b8cd] max-[650px]:w-auto"><Upload size={17} /></span>Add music
 </button>
 {isAdmin && (
-<Link className="flex min-h-[42px] w-full items-center gap-3 rounded-md px-3 text-[13px] text-[#a69dad] transition-colors hover:bg-[#24202b] hover:text-white max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-[5px] max-[650px]:px-[9px] max-[650px]:text-[10px]" href="/admin">
+<Link className="flex min-h-10.5 w-full items-center gap-3 rounded-md px-3 text-[13px] text-[#a69dad] transition-colors hover:bg-[#24202b] hover:text-white max-[650px]:min-h-9 max-[650px]:w-auto max-[650px]:gap-1.25 max-[650px]:px-2.25 max-[650px]:text-[10px]" href="/admin">
 <span className="grid w-5 place-items-center text-[#c4b8cd] max-[650px]:w-auto"><Disc3 size={17} /></span>Catalog admin
 </Link>
 )}
 </nav>
-<div className="mt-auto rounded-lg border border-[#e85be829] bg-gradient-to-br from-[#84358422] to-[#1f182f33] px-[14px] py-[17px] max-[650px]:hidden">
+<div className="mt-auto rounded-lg border border-[#e85be829] bg-linear-to-br from-[#84358422] to-[#1f182f33] px-3.5 py-4.25 max-[650px]:hidden">
 <span className="text-[#ff91d9]" aria-hidden="true"><Music2 size={19} /></span>
 <p className="mb-0 mt-2 text-[11px] leading-[1.65] text-[#a69dad]">
 {isPremium
@@ -494,17 +494,17 @@ disabled={!user || uploading}
 </p>
 </div>
 <Link className="ml-2 mt-6 text-[11px] text-[#8d8494] transition-colors hover:text-white max-[650px]:hidden" href="/">
-<span className="mr-[7px]" aria-hidden="true">←</span>Back to GrooveOn
+<span className="mr-1.75" aria-hidden="true">←</span>Back to GrooveOn
 </Link>
 </aside>
 
-<main className="min-w-0 px-[5.2%] pb-28 max-[900px]:px-[4%] max-[650px]:px-[18px] max-[650px]:pb-40" id="home">
-<header className="flex h-[77px] items-center gap-[18px] max-[650px]:h-16 max-[650px]:gap-[10px]">
+<main className="min-w-0 px-[5.2%] pb-28 max-[900px]:px-[4%] max-[650px]:px-4.5 max-[650px]:pb-40" id="home">
+<header className="flex h-19.25 items-center gap-4.5 max-[650px]:h-16 max-[650px]:gap-2.5">
 <div className="flex gap-2 max-[650px]:hidden" aria-label="Page history">
-<button className="grid size-[30px] place-items-center rounded-full border-0 bg-[#211c28] text-2xl leading-none text-[#e7e1eb] hover:bg-[#302938]" type="button" aria-label="Go back" onClick={() => router.back()}>‹</button>
-<button className="grid size-[30px] place-items-center rounded-full border-0 bg-[#211c28] text-2xl leading-none text-[#e7e1eb] hover:bg-[#302938]" type="button" aria-label="Go forward" onClick={() => router.forward()}>›</button>
+<button className="grid size-7.5 place-items-center rounded-full border-0 bg-[#211c28] text-2xl leading-none text-[#e7e1eb] hover:bg-[#302938]" type="button" aria-label="Go back" onClick={() => router.back()}>‹</button>
+<button className="grid size-7.5 place-items-center rounded-full border-0 bg-[#211c28] text-2xl leading-none text-[#e7e1eb] hover:bg-[#302938]" type="button" aria-label="Go forward" onClick={() => router.forward()}>›</button>
 </div>
-<label className="flex h-[39px] w-[min(390px,52vw)] items-center gap-[9px] rounded-full border border-transparent bg-[#211c28] px-3 text-[#a99faf] focus-within:border-[#e85be899] max-[650px]:w-full">
+<label className="flex h-9.75 w-[min(390px,52vw)] items-center gap-2.25 rounded-full border border-transparent bg-[#211c28] px-3 text-[#a99faf] focus-within:border-[#e85be899] max-[650px]:w-full">
 <span aria-hidden="true"><Search size={17} /></span>
 <span className="sr-only">Search your tracks</span>
 <input
@@ -528,17 +528,17 @@ onKeyDown={handleSearchKeyDown}
 )}
 </header>
 
-<section className="relative flex min-h-[284px] items-center justify-between overflow-hidden rounded-[9px] border border-white/10 bg-[linear-gradient(105deg,#30223b_0%,#31213c_46%,#261b30_100%)] px-10 py-[35px] after:absolute after:right-0 after:top-[-25%] after:h-[150%] after:w-[55%] after:skew-x-[-20deg] after:bg-[linear-gradient(90deg,transparent,rgba(232,91,232,.08))] after:content-[''] max-[900px]:px-[25px] max-[650px]:min-h-[230px] max-[650px]:px-[22px] max-[650px]:py-[27px]">
-<div className="relative z-[1]">
-<p className="mb-[13px] text-[9px] tracking-[.18em] text-[#ff91d9]">YOUR SPACE, YOUR SOUND</p>
+<section className="relative flex min-h-71 items-center justify-between overflow-hidden rounded-[9px] border border-white/10 bg-[linear-gradient(105deg,#30223b_0%,#31213c_46%,#261b30_100%)] px-10 py-8.75 after:absolute after:right-0 after:top-[-25%] after:h-[150%] after:w-[55%] after:skew-x-[-20deg] after:bg-[linear-gradient(90deg,transparent,rgba(232,91,232,.08))] after:content-[''] max-[900px]:px-6.25 max-[650px]:min-h-57.5 max-[650px]:px-5.5 max-[650px]:py-6.75">
+<div className="relative z-1">
+<p className="mb-3.25 text-[9px] tracking-[.18em] text-[#ff91d9]">YOUR SPACE, YOUR SOUND</p>
 <h1 className="text-[clamp(32px,4vw,48px)] font-semibold leading-[1.02] tracking-[-.06em] max-[650px]:text-4xl">
 Good music.<br /><span className="text-[#ff91d9]">Good mood.</span>
 </h1>
-<p className="mb-[19px] mt-3 text-xs text-[#c1b6c8] max-[650px]:max-w-[230px] max-[650px]:leading-snug">
+<p className="mb-4.75 mt-3 text-xs text-[#c1b6c8] max-[650px]:max-w-57.5 max-[650px]:leading-snug">
 {user ? "Explore the catalog or add your own audio files to build your personal soundtrack." : "Sign in to listen to your music from any device."}
 </p>
 <button
-className="inline-flex min-h-[39px] items-center justify-center gap-[10px] rounded-full bg-[#e85be8] px-4 text-[11px] font-bold text-[#1b101d] hover:bg-[#f27bf0] disabled:opacity-60"
+className="inline-flex min-h-9.75 items-center justify-center gap-2.5 rounded-full bg-[#e85be8] px-4 text-[11px] font-bold text-[#1b101d] hover:bg-[#f27bf0] disabled:opacity-60"
 type="button"
 onClick={() => user ? fileInputRef.current?.click() : router.push("/login")}
 disabled={uploading}
@@ -547,39 +547,39 @@ disabled={uploading}
 <span aria-hidden="true">{user ? "↑" : "→"}</span>
 </button>
 </div>
-<div className="relative mr-[2%] h-[210px] w-[270px] shrink-0 max-[900px]:-mr-[6%] max-[900px]:scale-[.82] max-[650px]:-mr-[52px] max-[650px]:h-[170px] max-[650px]:w-[145px] max-[650px]:scale-[.7]" aria-hidden="true">
-<div className="absolute right-[19px] top-[-8px] size-[220px] rounded-full border border-white/15 max-[650px]:right-[4px]" />
-<div className="absolute right-1 top-[-23px] size-[250px] rounded-full border border-white/10 max-[650px]:right-[4px]" />
-<div className="absolute right-[35px] top-2 grid size-[188px] animate-spin place-items-center rounded-full bg-[repeating-radial-gradient(circle_at_center,#1a1420_0_4px,#322337_5px_7px,#15121a_8px_10px)] shadow-[0_17px_43px_rgba(0,0,0,.4)] [animation-duration:24s] max-[650px]:right-[35px]">
-<div className="grid size-[57px] place-items-center rounded-full bg-gradient-to-br from-[#f383d5] to-[#c840ce] text-base font-bold text-[#251127]">GO</div>
+<div className="relative mr-[2%] h-52.5 w-67.5 shrink-0 max-[900px]:mr-[-6%] max-[900px]:scale-[.82] max-[650px]:-mr-13 max-[650px]:h-42.5 max-[650px]:w-36.25 max-[650px]:scale-[.7]" aria-hidden="true">
+<div className="absolute right-4.75 -top-2 size-55 rounded-full border border-white/15 max-[650px]:right-1" />
+<div className="absolute right-1 -top-5.75 size-62.5 rounded-full border border-white/10 max-[650px]:right-1" />
+<div className="absolute right-8.75 top-2 grid size-47 animate-spin place-items-center rounded-full bg-[repeating-radial-gradient(circle_at_center,#1a1420_0_4px,#322337_5px_7px,#15121a_8px_10px)] shadow-[0_17px_43px_rgba(0,0,0,.4)] [animation-duration:24s] max-[650px]:right-8.75">
+<div className="grid size-14.25 place-items-center rounded-full bg-linear-to-br from-[#f383d5] to-[#c840ce] text-base font-bold text-[#251127]">GO</div>
 </div>
-<div className="absolute right-3 top-[82px] h-[42px] w-[235px] opacity-40 [clip-path:polygon(0_46%,3%_42%,5%_53%,8%_30%,11%_70%,13%_48%,16%_18%,19%_83%,22%_42%,25%_52%,28%_7%,31%_94%,34%_45%,37%_56%,40%_24%,43%_76%,46%_41%,49%_53%,52%_12%,55%_88%,58%_47%,61%_57%,64%_30%,67%_71%,70%_41%,73%_52%,76%_18%,79%_83%,82%_45%,85%_55%,88%_27%,91%_73%,94%_43%,97%_54%,100%_46%)] [background:repeating-linear-gradient(90deg,transparent_0_7px,#ff9add_7px_9px,transparent_9px_14px)]">
+<div className="absolute right-3 top-20.5 h-10.5 w-58.75 opacity-40 [clip-path:polygon(0_46%,3%_42%,5%_53%,8%_30%,11%_70%,13%_48%,16%_18%,19%_83%,22%_42%,25%_52%,28%_7%,31%_94%,34%_45%,37%_56%,40%_24%,43%_76%,46%_41%,49%_53%,52%_12%,55%_88%,58%_47%,61%_57%,64%_30%,67%_71%,70%_41%,73%_52%,76%_18%,79%_83%,82%_45%,85%_55%,88%_27%,91%_73%,94%_43%,97%_54%,100%_46%)] [background:repeating-linear-gradient(90deg,transparent_0_7px,#ff9add_7px_9px,transparent_9px_14px)]">
 <div className="h-full w-full scale-y-[.65] opacity-60" />
 </div>
-<span className="absolute right-[33px] top-[10px] text-[17px] text-[#ffaddf]">✦</span>
+<span className="absolute right-8.25 top-2.5 text-[17px] text-[#ffaddf]">✦</span>
 </div>
 </section>
 
-{!authReady && <p className="my-[15px] text-[11px] leading-[1.65] text-[#c9b8ce]" role="status">Checking your sign-in…</p>}
+{!authReady && <p className="my-3.75 text-[11px] leading-[1.65] text-[#c9b8ce]" role="status">Checking your sign-in…</p>}
 {playerError && (
-<p className="my-[15px] text-[11px] leading-[1.65] text-[#c9b8ce]" role="alert">
+<p className="my-3.75 text-[11px] leading-[1.65] text-[#c9b8ce]" role="alert">
 Add your Supabase project URL and publishable key to <code className="text-[#f0c4ef]">.env.local</code>, then restart the app. See the README for storage setup.
 </p>
 )}
 {authReady && !playerError && !user && (
-<p className="my-[15px] text-[11px] leading-[1.65] text-[#c9b8ce]" role="status">
+<p className="my-3.75 text-[11px] leading-[1.65] text-[#c9b8ce]" role="status">
 <Link className="text-[#ff91d9]" href="/login">Log in or create an account</Link> to open your music library.
 </p>
 )}
 
-<section className="pt-[37px]" id="library">
+<section className="pt-9.25" id="library">
 <div className="flex items-end justify-between">
 <div>
-<p className="mb-[7px] text-[9px] tracking-[.18em] text-[#ff91d9]">YOUR COLLECTION</p>
+<p className="mb-1.75 text-[9px] tracking-[.18em] text-[#ff91d9]">YOUR COLLECTION</p>
 <h2 className="text-[25px] font-semibold tracking-[-.04em]">Your library</h2>
 </div>
 <button
-className="inline-flex min-h-[35px] items-center gap-[7px] rounded-full border border-white/15 bg-transparent px-[13px] text-[11px] text-[#e9e2ed] hover:bg-white/10 disabled:opacity-50"
+className="inline-flex min-h-8.75 items-center gap-1.75 rounded-full border border-white/15 bg-transparent px-3.25 text-[11px] text-[#e9e2ed] hover:bg-white/10 disabled:opacity-50"
 type="button"
 onClick={() => fileInputRef.current?.click()}
 disabled={!user || uploading}
@@ -588,14 +588,14 @@ disabled={!user || uploading}
 </button>
 </div>
 
-<div className="flex min-h-[57px] items-center justify-between">
+<div className="flex min-h-14.25 items-center justify-between">
 <div className="flex gap-2">
 {(["all", "liked", "mine"] as const).map((tab) => (
 <button
 key={tab}
 type="button"
 onClick={() => setView(tab)}
-className={`rounded-full px-[13px] py-[7px] text-[10px] ${view === tab ? "bg-[#302333] text-[#f2c0e8]" : "text-[#817887] hover:text-white"}`}
+className={`rounded-full px-3.25 py-1.75 text-[10px] ${view === tab ? "bg-[#302333] text-[#f2c0e8]" : "text-[#817887] hover:text-white"}`}
 >
 {tab === "all" ? "All tracks" : tab === "liked" ? "Liked" : `My uploads (${myUploads}/${uploadLimit})`}
 </button>
@@ -604,7 +604,7 @@ className={`rounded-full px-[13px] py-[7px] text-[10px] ${view === tab ? "bg-[#3
 <span className="text-[10px] text-[#817887]">{tracks.length} {tracks.length === 1 ? "track" : "tracks"}</span>
 </div>
 
-<div className="grid min-h-[35px] grid-cols-[38px_minmax(160px,1.4fr)_minmax(100px,1fr)_70px_28px] items-center gap-3 border-b border-white/10 text-[10px] text-[#827a89] max-[900px]:grid-cols-[32px_minmax(150px,1.5fr)_minmax(70px,.8fr)_55px_20px] max-[900px]:gap-[7px] max-[650px]:grid-cols-[25px_minmax(0,1fr)_50px_18px] max-[650px]:gap-[5px] max-[650px]:text-[9px]" aria-hidden="true">
+<div className="grid min-h-8.75 grid-cols-[38px_minmax(160px,1.4fr)_minmax(100px,1fr)_70px_28px] items-center gap-3 border-b border-white/10 text-[10px] text-[#827a89] max-[900px]:grid-cols-[32px_minmax(150px,1.5fr)_minmax(70px,.8fr)_55px_20px] max-[900px]:gap-1.75 max-[650px]:grid-cols-[25px_minmax(0,1fr)_50px_18px] max-[650px]:gap-1.25 max-[650px]:text-[9px]" aria-hidden="true">
 <span>#</span>
 <span>Title</span>
 <span className="max-[650px]:hidden">Access</span>
@@ -612,19 +612,19 @@ className={`rounded-full px-[13px] py-[7px] text-[10px] ${view === tab ? "bg-[#3
 <span />
 </div>
 
-{loadingTracks && <p className="py-[38px] text-center text-xs text-[#a69dad]">Loading your library…</p>}
+{loadingTracks && <p className="py-9.5 text-center text-xs text-[#a69dad]">Loading your library…</p>}
 
 <ol className="m-0 list-none p-0" aria-label="Your music tracks">
 {visibleTracks.map(({ track, index }) => (
 <li
-className="grid min-h-[58px] grid-cols-[38px_minmax(160px,1.4fr)_minmax(100px,1fr)_70px_28px] items-center gap-3 border-b border-white/[.055] text-[11px] text-[#8f8796] hover:bg-white/[.035] max-[900px]:grid-cols-[32px_minmax(150px,1.5fr)_minmax(70px,.8fr)_55px_20px] max-[900px]:gap-[7px] max-[650px]:grid-cols-[25px_minmax(0,1fr)_50px_18px] max-[650px]:gap-[5px]"
+className="grid min-h-14.5 grid-cols-[38px_minmax(160px,1.4fr)_minmax(100px,1fr)_70px_28px] items-center gap-3 border-b border-white/5.5 text-[11px] text-[#8f8796] hover:bg-white/[.035] max-[900px]:grid-cols-[32px_minmax(150px,1.5fr)_minmax(70px,.8fr)_55px_20px] max-[900px]:gap-1.75 max-[650px]:grid-cols-[25px_minmax(0,1fr)_50px_18px] max-[650px]:gap-1.25"
 key={track.path}
 >
-<span className="pl-3 max-[650px]:pl-[3px]">{track.path === currentPath && isPlaying ? "♫" : index + 1}</span>
+<span className="pl-3 max-[650px]:pl-0.75">{track.path === currentPath && isPlaying ? "♫" : index + 1}</span>
 
-<div className="flex min-w-0 items-center gap-[11px] max-[650px]:gap-2">
+<div className="flex min-w-0 items-center gap-2.75 max-[650px]:gap-2">
 <span
-  className="grid size-[37px] shrink-0 place-items-center rounded text-base text-white/90 max-[650px]:size-[33px]"
+  className="grid size-9.25 shrink-0 place-items-center rounded text-base text-white/90 max-[650px]:size-8.25"
   style={track.coverUrl
     ? { backgroundImage: `url(${track.coverUrl})`, backgroundSize: "cover", backgroundPosition: "center" }
     : { background: covers[index % covers.length] }}
@@ -658,7 +658,7 @@ key={track.path}
 <span className="tabular-nums text-[#918896]">{formatTime(track.duration)}</span>
 
 <button
-className="grid size-[25px] place-items-center rounded-full border-0 bg-transparent text-[#c8bfce] hover:bg-[#382a3c] hover:text-white"
+className="grid size-6.25 place-items-center rounded-full border-0 bg-transparent text-[#c8bfce] hover:bg-[#382a3c] hover:text-white"
 type="button"
 aria-label={`${track.path === currentPath && isPlaying ? "Pause" : "Play"} ${track.title}`}
 onClick={() => track.path === currentPath && isPlaying ? audioRef.current?.pause() : void selectTrack(track, true)}
@@ -670,25 +670,25 @@ onClick={() => track.path === currentPath && isPlaying ? audioRef.current?.pause
 </ol>
 
 {showEmpty && (
-<div className="flex min-h-[240px] flex-col items-center justify-center px-[15px] py-[35px] text-center">
-<div className="grid size-[47px] place-items-center rounded-full border border-[#e85be84d] text-[#ff91d9]" aria-hidden="true"><Disc3 size={22} /></div>
-<h3 className="mb-[5px] mt-[13px] text-base font-semibold">{user ? "Nothing here yet" : "Your music, all in one place"}</h3>
+<div className="flex min-h-60 flex-col items-center justify-center px-3.75 py-8.75 text-center">
+<div className="grid size-11.75 place-items-center rounded-full border border-[#e85be84d] text-[#ff91d9]" aria-hidden="true"><Disc3 size={22} /></div>
+<h3 className="mb-1.25 mt-3.25 text-base font-semibold">{user ? "Nothing here yet" : "Your music, all in one place"}</h3>
 <p className="mb-4 text-[11px] text-[#9990a0]">{user ? "Upload audio files from your device to play them in GrooveOn." : "Sign in to listen and to upload your own music."}</p>
 {user ? (
-<button className="inline-flex min-h-9 items-center justify-center gap-[17px] rounded-full border border-white/30 bg-transparent px-[15px] text-[10px] font-bold text-white hover:bg-white/10 disabled:opacity-50" type="button" onClick={() => fileInputRef.current?.click()} disabled={uploading}>
+<button className="inline-flex min-h-9 items-center justify-center gap-4.25 rounded-full border border-white/30 bg-transparent px-3.75 text-[10px] font-bold text-white hover:bg-white/10 disabled:opacity-50" type="button" onClick={() => fileInputRef.current?.click()} disabled={uploading}>
 Choose audio files
 </button>
 ) : (
-<Link className="inline-flex min-h-9 items-center justify-center rounded-full border border-white/30 bg-transparent px-[15px] text-[10px] font-bold text-white hover:bg-white/10" href="/login">Log in or sign up</Link>
+<Link className="inline-flex min-h-9 items-center justify-center rounded-full border border-white/30 bg-transparent px-3.75 text-[10px] font-bold text-white hover:bg-white/10" href="/login">Log in or sign up</Link>
 )}
 </div>
 )}
 {!loadingTracks && tracks.length > 0 && visibleTracks.length === 0 && (
-<p className="py-[38px] text-center text-xs text-[#a69dad]">
+<p className="py-9.5 text-center text-xs text-[#a69dad]">
 {view === "liked" ? "You haven't liked any songs yet." : view === "mine" ? "You haven't uploaded anything yet." : "No tracks match your search."}
 </p>
 )}
-{message && <p className="my-[15px] text-[11px] leading-[1.65] text-[#c9b8ce]" role="status">{message}</p>}
+{message && <p className="my-3.75 text-[11px] leading-[1.65] text-[#c9b8ce]" role="status">{message}</p>}
 </section>
 </main>
 </div>
@@ -723,15 +723,15 @@ if (currentTrack) setMessage("This audio file couldn't be played. Try MP3, M4A, 
 }}
 />
 
-<footer className="fixed inset-x-0 bottom-0 z-10 grid min-h-[86px] grid-cols-[minmax(180px,1fr)_minmax(280px,1.2fr)_minmax(120px,1fr)] items-center gap-5 border-t border-white/10 bg-[#16121cf7] px-6 py-[10px] shadow-[0_-12px_36px_rgba(0,0,0,.15)] max-[900px]:grid-cols-[minmax(155px,1fr)_minmax(250px,1.3fr)_minmax(70px,.5fr)] max-[900px]:gap-3 max-[900px]:px-4 max-[650px]:min-h-[132px] max-[650px]:grid-cols-[minmax(0,1fr)_58px] max-[650px]:grid-rows-[47px_52px] max-[650px]:gap-x-2 max-[650px]:px-[14px] max-[650px]:pb-3">
-<div className="col-start-1 row-start-1 flex min-w-0 items-center gap-[11px]">
+<footer className="fixed inset-x-0 bottom-0 z-10 grid min-h-21.5 grid-cols-[minmax(180px,1fr)_minmax(280px,1.2fr)_minmax(120px,1fr)] items-center gap-5 border-t border-white/10 bg-[#16121cf7] px-6 py-2.5 shadow-[0_-12px_36px_rgba(0,0,0,.15)] max-[900px]:grid-cols-[minmax(155px,1fr)_minmax(250px,1.3fr)_minmax(70px,.5fr)] max-[900px]:gap-3 max-[900px]:px-4 max-[650px]:min-h-33 max-[650px]:grid-cols-[minmax(0,1fr)_58px] max-[650px]:grid-rows-[47px_52px] max-[650px]:gap-x-2 max-[650px]:px-3.5 max-[650px]:pb-3">
+<div className="col-start-1 row-start-1 flex min-w-0 items-center gap-2.75">
 <div
-className="grid size-[45px] shrink-0 place-items-center rounded bg-gradient-to-br from-[#583754] to-[#d552bb] bg-cover bg-center text-white max-[650px]:size-[37px]"
+className="grid size-11.25 shrink-0 place-items-center rounded bg-linear-to-br from-[#583754] to-[#d552bb] bg-cover bg-center text-white max-[650px]:size-9.25"
 style={currentTrack?.coverUrl ? { backgroundImage: `url(${currentTrack.coverUrl})` } : undefined}
 >
 {!currentTrack?.coverUrl && <Music2 size={19} />}
 </div>
-<div className="grid min-w-0 gap-[5px]">
+<div className="grid min-w-0 gap-1.25">
 <strong className="overflow-hidden text-ellipsis whitespace-nowrap text-[11px] font-semibold text-[#f2edf4]">{currentTrack?.title ?? "Nothing playing"}</strong>
 <span className="overflow-hidden text-ellipsis whitespace-nowrap text-[10px] text-[#8c8392]">{currentTrack ? currentTrack.artist : "Choose a track to begin"}</span>
 </div>
@@ -750,12 +750,12 @@ disabled={!currentTrack || !user}
 </button>
 </div>
 
-<div className="col-start-2 w-full max-w-[510px] justify-self-center max-[650px]:col-span-2 max-[650px]:col-start-1 max-[650px]:row-start-2 max-[650px]:max-w-none">
-<div className="flex h-9 items-center justify-center gap-[19px] max-[650px]:h-[29px] max-[650px]:gap-[17px]">
-<button className={`grid size-[27px] place-items-center border-0 bg-transparent text-[#958b9b] hover:text-[#ff91d9] max-[650px]:size-6 ${shuffle ? "text-[#ff91d9]" : ""}`} type="button" aria-label="Shuffle" aria-pressed={shuffle} onClick={() => setShuffle((value) => !value)}><Shuffle size={16} /></button>
-<button className="grid size-[27px] place-items-center border-0 bg-transparent text-[#c0b8c5] hover:text-white max-[650px]:size-6" type="button" aria-label="Previous track" onClick={() => void playPrevious()}><SkipBack size={18} /></button>
+<div className="col-start-2 w-full max-w-127.5 justify-self-center max-[650px]:col-span-2 max-[650px]:col-start-1 max-[650px]:row-start-2 max-[650px]:max-w-none">
+<div className="flex h-9 items-center justify-center gap-4.75 max-[650px]:h-7.25 max-[650px]:gap-4.25">
+<button className={`grid size-6.75 place-items-center border-0 bg-transparent text-[#958b9b] hover:text-[#ff91d9] max-[650px]:size-6 ${shuffle ? "text-[#ff91d9]" : ""}`} type="button" aria-label="Shuffle" aria-pressed={shuffle} onClick={() => setShuffle((value) => !value)}><Shuffle size={16} /></button>
+<button className="grid size-6.75 place-items-center border-0 bg-transparent text-[#c0b8c5] hover:text-white max-[650px]:size-6" type="button" aria-label="Previous track" onClick={() => void playPrevious()}><SkipBack size={18} /></button>
 <button
-className="grid size-[33px] place-items-center rounded-full border-0 bg-[#f7f0f8] text-[#211626] hover:scale-105 hover:bg-[#ff91d9] max-[650px]:size-[29px]"
+className="grid size-8.25 place-items-center rounded-full border-0 bg-[#f7f0f8] text-[#211626] hover:scale-105 hover:bg-[#ff91d9] max-[650px]:size-7.25"
 type="button"
 aria-label={isPlaying ? "Pause" : "Play"}
 aria-pressed={isPlaying}
@@ -763,13 +763,13 @@ onClick={() => isPlaying ? audioRef.current?.pause() : void playCurrent()}
 >
 {isPlaying ? <Pause size={14} fill="currentColor" /> : <Play size={14} fill="currentColor" />}
 </button>
-<button className="grid size-[27px] place-items-center border-0 bg-transparent text-[#c0b8c5] hover:text-white max-[650px]:size-6" type="button" aria-label="Next track" onClick={() => void playNext()}><SkipForward size={18} /></button>
-<button className={`grid size-[27px] place-items-center border-0 bg-transparent text-[#958b9b] hover:text-[#ff91d9] max-[650px]:size-6 ${repeat ? "text-[#ff91d9]" : ""}`} type="button" aria-label="Repeat" aria-pressed={repeat} onClick={() => setRepeat((value) => !value)}><Repeat size={16} /></button>
+<button className="grid size-6.75 place-items-center border-0 bg-transparent text-[#c0b8c5] hover:text-white max-[650px]:size-6" type="button" aria-label="Next track" onClick={() => void playNext()}><SkipForward size={18} /></button>
+<button className={`grid size-6.75 place-items-center border-0 bg-transparent text-[#958b9b] hover:text-[#ff91d9] max-[650px]:size-6 ${repeat ? "text-[#ff91d9]" : ""}`} type="button" aria-label="Repeat" aria-pressed={repeat} onClick={() => setRepeat((value) => !value)}><Repeat size={16} /></button>
 </div>
-<div className="grid grid-cols-[32px_minmax(0,1fr)_32px] items-center gap-2 text-[9px] tabular-nums text-[#8d8493] max-[650px]:gap-[6px]">
+<div className="grid grid-cols-[32px_minmax(0,1fr)_32px] items-center gap-2 text-[9px] tabular-nums text-[#8d8493] max-[650px]:gap-1.5">
 <span>{formatTime(currentTime)}</span>
 <input
-className="h-[3px] w-full cursor-pointer accent-[#ff91d9] disabled:cursor-not-allowed disabled:opacity-40"
+className="h-0.75 w-full cursor-pointer accent-[#ff91d9] disabled:cursor-not-allowed disabled:opacity-40"
 type="range"
 min="0"
 max={duration || 0}
@@ -787,9 +787,9 @@ disabled={!currentTrack || !duration}
 </div>
 </div>
 
-<div className="flex items-center justify-end gap-[10px] text-[#b6adbd] max-[650px]:col-start-2 max-[650px]:row-start-1">
+<div className="flex items-center justify-end gap-2.5 text-[#b6adbd] max-[650px]:col-start-2 max-[650px]:row-start-1">
 <Volume2 size={16} aria-hidden="true" />
-<input className="h-[3px] w-[min(100px,50%)] cursor-pointer accent-[#ff91d9] max-[650px]:hidden" type="range" min="0" max="1" step="0.01" value={volume} aria-label="Volume" onChange={(event) => setVolume(Number(event.target.value))} />
+<input className="h-0.75 w-[min(100px,50%)] cursor-pointer accent-[#ff91d9] max-[650px]:hidden" type="range" min="0" max="1" step="0.01" value={volume} aria-label="Volume" onChange={(event) => setVolume(Number(event.target.value))} />
 </div>
 </footer>
 </div>
