@@ -36,24 +36,23 @@ listener.subscription.unsubscribe();
 }, []);
 
 return (
-<header className="mx-auto flex h-[82px] w-full max-w-[1440px] items-center justify-between border-b border-white/10 px-[7.2%] max-[850px]:px-[5%] max-[600px]:h-[70px] max-[600px]:px-5">
+<header className="mx-auto flex h-20.5 w-full max-w-360 items-center justify-between border-b border-white/10 px-[7.2%] max-[850px]:px-[5%] max-[600px]:h-17.5 max-[600px]:px-5">
 <Link className="inline-flex items-center" href="/" aria-label="GrooveOn home">
 <Image
-className="block h-auto w-36 max-[600px]:w-[122px]"
+className="block h-auto w-36 max-[600px]:w-30.5"
 src="/images/grooveon_logo.png"
 alt="GrooveOn"
 width={310}
 height={80}
-priority
 />
 </Link>
 
-<nav className="flex items-center gap-[34px] max-[600px]:hidden" aria-label="Main navigation">
+<nav className="flex items-center gap-8.5 max-[600px]:hidden" aria-label="Main navigation">
 <Link className={textLink} href="/#discover">Discover</Link>
 <Link className={textLink} href="/#your-music">Your music</Link>
 </nav>
 
-<div className="flex items-center gap-[25px] max-[600px]:gap-[15px]">
+<div className="flex items-center gap-6.25 max-[600px]:gap-3.75">
 {signedIn ? (
 <Link className={primaryButton} href="/grooveon">
 Open player <span aria-hidden="true">→</span>

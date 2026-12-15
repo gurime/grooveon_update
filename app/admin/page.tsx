@@ -140,9 +140,9 @@ const readyCount = items.filter((item) => item.status === "ready").length;
 return (
 <div className="flex min-h-screen flex-col bg-[#100d16] text-[#f7f3fa]">
 <Navbar />
-<main className="mx-auto w-full max-w-[1100px] flex-1 px-5 py-10">
+<main className="mx-auto w-full max-w-275 flex-1 px-5 py-10">
 <p className="mb-3 text-[10px] font-bold tracking-[.18em] text-[#ff91d9]">ADMIN</p>
-<h1 className="mb-6 text-4xl font-semibold tracking-[-.05em]">Upload to the catalog</h1>
+<h1 className="mb-6 text-4xl font-semibold tracking-tighter">Upload to the catalog</h1>
 
 {gate === "checking" && <p className="text-xs text-[#a69dad]">Checking access…</p>}
 {gate === "denied" && (
